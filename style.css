@@ -1,0 +1,16 @@
+.question-div {
+  background: #f3f3f3;
+  padding: 23px 39px;
+}
+.heighcls {
+  height: 56px;
+}
+.option-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.option-item label {
+  margin: 0;
+  cursor: pointer;
+}
